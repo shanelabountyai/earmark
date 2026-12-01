@@ -23,3 +23,9 @@ Build-log #23: multi-tenant marketing budget and agency-spend governance. Each c
 
 ## Commands
 `npm test` · `npm run test:engines` · `npm run test:e2e` · `npm run lint` · `npm run typecheck` · `npm run seed:demo` · `npm run foundation:status` · `npm run foundation:drift`
+
+## Morning pickup (after an overnight cloud run)
+1. Read the run's PR and the top section of `NEXT.md`: what was built, decided and left open, and the gate output.
+2. **Clean, green, no open questions:** review and merge it yourself (`main` deploys to production). No need to pull it down.
+3. **Needs judgment, checks failed, or it touches deploy or secrets:** pick it up locally. `git fetch`, check out the PR branch in VS Code, start Claude Code. It reads this file and `NEXT.md`, so it continues on the same branch and PR.
+4. Make the decisions in that local session, not in chat, and record each one in the decision log (`prd-earmark.md`) so tonight's run builds on it.
